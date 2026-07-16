@@ -5,9 +5,6 @@ const contactIcons = {
   location: (
     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="text-accent"><path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
   ),
-  phone: (
-    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="text-accent"><path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-  ),
   email: (
     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" className="text-accent"><path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
   ),
@@ -92,26 +89,7 @@ function Contact({ id, t }) {
                 </div>
               </motion.div>
 
-              {/* 2. Phone Card */}
-              <motion.div
-                variants={itemVariants}
-                whileHover={{ x: 6, borderColor: "var(--accent)" }}
-                className="glass-panel p-5 rounded-2xl border-white/5 shadow-md flex items-center gap-4 transition-all duration-300 select-none"
-              >
-                <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
-                  {contactIcons.phone}
-                </div>
-                <div>
-                  <span className="text-[10px] font-bold text-text-muted uppercase tracking-widest block font-mono">
-                    {t.title === "Contacto" ? "Teléfono" : "Phone"}
-                  </span>
-                  <a href={`tel:${t.info.phone}`} className="text-sm font-semibold text-text-main hover:text-accent transition-colors">
-                    {t.info.phone}
-                  </a>
-                </div>
-              </motion.div>
-
-              {/* 3. Email Card */}
+              {/* 2. Email Card */}
               <motion.div
                 variants={itemVariants}
                 whileHover={{ x: 6, borderColor: "var(--accent)" }}

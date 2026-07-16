@@ -12,7 +12,6 @@ export const portfolioData = {
         "Enfocada en la creación de aplicaciones funcionales, optimización de procesos y diseño de soluciones que aporten valor a los usuarios.",
       ctaProjects: "Ver Proyectos",
       ctaContact: "Contactar",
-      ctaCv: "Descargar CV",
     },
     about: {
       title: "Sobre mí",
@@ -192,7 +191,6 @@ export const portfolioData = {
       githubBtn: "Ver Perfil en GitHub",
       info: {
         location: "San José de Cúcuta, Colombia",
-        phone: "+57 3208862952",
         email: "leydialejaduran@gmail.com",
         linkedin: "https://linkedin.com/in/leydi-alejandra-durán-rozo",
         github: "https://github.com/LeydiD",
@@ -212,7 +210,6 @@ export const portfolioData = {
         "Focused on building functional applications, optimizing processes, and designing solutions that deliver real value to users.",
       ctaProjects: "View Projects",
       ctaContact: "Get in Touch",
-      ctaCv: "Download Resume",
     },
     about: {
       title: "About Me",
@@ -392,7 +389,6 @@ export const portfolioData = {
       githubBtn: "GitHub Profile",
       info: {
         location: "San José de Cúcuta, Colombia",
-        phone: "+57 3208862952",
         email: "leydialejaduran@gmail.com",
         linkedin: "https://linkedin.com/in/leydi-alejandra-durán-rozo",
         github: "https://github.com/LeydiD",
